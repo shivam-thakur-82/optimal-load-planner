@@ -11,7 +11,6 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/api/v1/load-optimizer")
 public class LoadOptimizerController {
 
-    // Spring injects the implementation automatically via the interface
     private final OptimizationService optimizationService;
 
     public LoadOptimizerController(OptimizationService optimizationService) {

@@ -17,7 +17,7 @@ public class CacheConfig {
     public Caffeine<Object, Object> caffeineConfig() {
         return Caffeine.newBuilder()
                 .expireAfterWrite(10, TimeUnit.MINUTES) // Auto-delete after 10 mins
-                .maximumSize(1000); // Keep a maximum of 1,000 unique requests in memory
+                .maximumSize(1000); // Keeps a maximum of 1,000 unique requests in memory
     }
 
     @Bean
